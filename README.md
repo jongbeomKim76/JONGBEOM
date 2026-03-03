@@ -1,2 +1,1 @@
-# JONGBEOM
-개인 리포지토리
+# About me
